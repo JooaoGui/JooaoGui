@@ -15,6 +15,7 @@ Merged
 - [Samuel-Oliveira/Java_NFe#369](https://github.com/Samuel-Oliveira/Java_NFe/pull/369): the DANFE now prints the IBS/CBS tax regime from Brazil's tax reform
 - [jhipster/generator-jhipster#36461](https://github.com/jhipster/generator-jhipster/pull/36461): generated apps lowercased logins with the system locale, so sign-up broke on Turkish machines
 - [wmixvideo/nfe#1230](https://github.com/wmixvideo/nfe/pull/1230): NFC-e DANFE now accepts `nfeProc` with a namespace prefix
+- [Samuel-Oliveira/Java_CTe#54](https://github.com/Samuel-Oliveira/Java_CTe/pull/54): an invalid or empty `cClassTrib` no longer reuses the previous item's IBS/CBS classification
 
 In review
 
