@@ -18,6 +18,7 @@ Merged
 - [Samuel-Oliveira/Java_CTe#54](https://github.com/Samuel-Oliveira/Java_CTe/pull/54): an invalid or empty `cClassTrib` no longer reuses the previous item's IBS/CBS classification
 - [Samuel-Oliveira/Java_CTe#55](https://github.com/Samuel-Oliveira/Java_CTe/pull/55): no more `NullPointerException` in `IbsCbsUtil` when a classification comes without `cClassTrib`
 - [jhipster/generator-jhipster#36652](https://github.com/jhipster/generator-jhipster/pull/36652): a field pattern with an escape like `\-` broke the lint of generated React apps
+- [MobilityData/gtfs-validator#2269](https://github.com/MobilityData/gtfs-validator/pull/2269): row numbers on the shape distance notices
 
 In review
 
@@ -26,7 +27,6 @@ In review
 - [Shopify/hydrogen#4421](https://github.com/Shopify/hydrogen/pull/4421): `gql check` broke when the project and the temp folder were on different Windows drives
 - [jhipster/generator-jhipster#36463](https://github.com/jhipster/generator-jhipster/pull/36463): Jackson 3 was silently dropping fields like `kValue`
 - [androidx/media#3575](https://github.com/androidx/media/pull/3575): read the DVB supplementary audio descriptor in `TsExtractor`
-- [MobilityData/gtfs-validator#2269](https://github.com/MobilityData/gtfs-validator/pull/2269): row numbers on the shape distance notices
 - [ctt-gob-es/clienteafirma#604](https://github.com/ctt-gob-es/clienteafirma/pull/604): local signing servers now listen only on `127.0.0.1`
 - [aaif-goose/goose#13708](https://github.com/aaif-goose/goose/pull/13708): correct PATH instructions after installing on Windows
 
