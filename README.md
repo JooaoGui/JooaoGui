@@ -17,10 +17,10 @@ Merged
 - [wmixvideo/nfe#1230](https://github.com/wmixvideo/nfe/pull/1230): NFC-e DANFE now accepts `nfeProc` with a namespace prefix
 - [Samuel-Oliveira/Java_CTe#54](https://github.com/Samuel-Oliveira/Java_CTe/pull/54): an invalid or empty `cClassTrib` no longer reuses the previous item's IBS/CBS classification
 - [Samuel-Oliveira/Java_CTe#55](https://github.com/Samuel-Oliveira/Java_CTe/pull/55): no more `NullPointerException` in `IbsCbsUtil` when a classification comes without `cClassTrib`
+- [jhipster/generator-jhipster#36652](https://github.com/jhipster/generator-jhipster/pull/36652): a field pattern with an escape like `\-` broke the lint of generated React apps
 
 In review
 
-- [jhipster/generator-jhipster#36652](https://github.com/jhipster/generator-jhipster/pull/36652): a field pattern with an escape like `\-` broke the lint of generated React apps
 - [spring-projects/spring-kafka#4997](https://github.com/spring-projects/spring-kafka/pull/4997): share consumers (Kafka queues) ignored the consumer properties set on the container or the listener
 - [spring-projects/spring-data-jpa#4436](https://github.com/spring-projects/spring-data-jpa/pull/4436): sorting by an HQL alias written without `AS` broke the query
 - [Shopify/hydrogen#4421](https://github.com/Shopify/hydrogen/pull/4421): `gql check` broke when the project and the temp folder were on different Windows drives
