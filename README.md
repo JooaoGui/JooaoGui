@@ -18,7 +18,7 @@ Merged
 - [Samuel-Oliveira/Java_CTe#54](https://github.com/Samuel-Oliveira/Java_CTe/pull/54): an invalid or empty `cClassTrib` no longer reuses the previous item's IBS/CBS classification
 - [Samuel-Oliveira/Java_CTe#55](https://github.com/Samuel-Oliveira/Java_CTe/pull/55): no more `NullPointerException` in `IbsCbsUtil` when a classification comes without `cClassTrib`
 - [jhipster/generator-jhipster#36652](https://github.com/jhipster/generator-jhipster/pull/36652): a field pattern with an escape like `\-` broke the lint of generated React apps
-- [MobilityData/gtfs-validator#2269](https://github.com/MobilityData/gtfs-validator/pull/2269): row numbers on the shape distance notices
+- [MobilityData/gtfs-validator#2269](https://github.com/MobilityData/gtfs-validator/pull/2269): row numbers on the shape distance notices, shipped in [v9.0.0](https://github.com/MobilityData/gtfs-validator/releases/tag/v9.0.0)
 
 In review
 
