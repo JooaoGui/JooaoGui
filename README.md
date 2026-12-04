@@ -2,7 +2,7 @@
 
 Java and Spring Boot developer from Brazil. Most of my time goes into backend work and into fixing real bugs in open-source projects.
 
-[LinkedIn](https://www.linkedin.com/in/joao-guilherme-andrade-santos) · Maranhão, Brazil · open to remote work
+[Portfolio](https://jooaogui.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/joao-guilherme-andrade-santos) · Maranhão, Brazil · open to remote work
 
 #### What I'm building
 
