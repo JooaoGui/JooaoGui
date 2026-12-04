@@ -19,6 +19,8 @@ Merged
 - [Samuel-Oliveira/Java_CTe#55](https://github.com/Samuel-Oliveira/Java_CTe/pull/55): no more `NullPointerException` in `IbsCbsUtil` when a classification comes without `cClassTrib`
 - [jhipster/generator-jhipster#36652](https://github.com/jhipster/generator-jhipster/pull/36652): a field pattern with an escape like `\-` broke the lint of generated React apps
 - [MobilityData/gtfs-validator#2269](https://github.com/MobilityData/gtfs-validator/pull/2269): row numbers on the shape distance notices, shipped in [v9.0.0](https://github.com/MobilityData/gtfs-validator/releases/tag/v9.0.0)
+- [MobilityData/gtfs-validator-api#15](https://github.com/MobilityData/gtfs-validator-api/pull/15): caps how many validations run at once and answers `429` with `Retry-After` when the server is busy
+- [MobilityData/gtfs-validator-api#16](https://github.com/MobilityData/gtfs-validator-api/pull/16): validating a feed by URL could make the server reach internal addresses or the cloud metadata endpoint (SSRF)
 
 In review
 
@@ -29,6 +31,7 @@ In review
 - [androidx/media#3575](https://github.com/androidx/media/pull/3575): read the DVB supplementary audio descriptor in `TsExtractor`
 - [ctt-gob-es/clienteafirma#604](https://github.com/ctt-gob-es/clienteafirma/pull/604): local signing servers now listen only on `127.0.0.1`
 - [aaif-goose/goose#13708](https://github.com/aaif-goose/goose/pull/13708): correct PATH instructions after installing on Windows
+- [MobilityData/gtfs-validator-api#17](https://github.com/MobilityData/gtfs-validator-api/pull/17): the Docker image let the JVM use only 25% of the container memory
 
 #### Tools I use
 
