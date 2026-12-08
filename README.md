@@ -8,6 +8,8 @@ Java and Spring Boot developer from Brazil. Most of my time goes into backend wo
 
 **[bootleap](https://github.com/JooaoGui/bootleap)** tells you what will break before you upgrade to Spring Boot 4. It reads your build and code and points at each problem with the fix next to it. Runs as a CLI or as a [GitHub Action](https://github.com/marketplace/actions/bootleap-spring-boot-4-upgrade-check) that comments on your PR.
 
+**[Prazo-juridicoBR](https://prazo.neonstudio.digital/)** is a free deadline calculator for Brazilian lawyers. It counts business days by the court rules, skips holidays and shows the count day by day. Built with Java 21, Spring Boot 4, PostgreSQL and React.
+
 #### Open source
 
 Merged
