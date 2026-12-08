@@ -24,10 +24,10 @@ Merged
 - [MobilityData/gtfs-validator-api#15](https://github.com/MobilityData/gtfs-validator-api/pull/15): caps how many validations run at once and answers `429` with `Retry-After` when the server is busy
 - [MobilityData/gtfs-validator-api#16](https://github.com/MobilityData/gtfs-validator-api/pull/16): validating a feed by URL could make the server reach internal addresses or the cloud metadata endpoint (SSRF)
 - [MobilityData/gtfs-validator-api#17](https://github.com/MobilityData/gtfs-validator-api/pull/17): the Docker image let the JVM use only 25% of the container memory
+- [spring-projects/spring-kafka#4997](https://github.com/spring-projects/spring-kafka/pull/4997): share consumers (Kafka queues) ignored the consumer properties set on the container or the listener
 
 In review
 
-- [spring-projects/spring-kafka#4997](https://github.com/spring-projects/spring-kafka/pull/4997): share consumers (Kafka queues) ignored the consumer properties set on the container or the listener
 - [spring-projects/spring-data-jpa#4436](https://github.com/spring-projects/spring-data-jpa/pull/4436): sorting by an HQL alias written without `AS` broke the query
 - [Shopify/hydrogen#4421](https://github.com/Shopify/hydrogen/pull/4421): `gql check` broke when the project and the Hydrogen package were on different Windows drives
 - [jhipster/generator-jhipster#36463](https://github.com/jhipster/generator-jhipster/pull/36463): Jackson 3 was silently dropping fields like `kValue`
