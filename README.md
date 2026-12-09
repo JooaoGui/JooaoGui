@@ -25,6 +25,7 @@ Merged
 - [MobilityData/gtfs-validator-api#16](https://github.com/MobilityData/gtfs-validator-api/pull/16): validating a feed by URL could make the server reach internal addresses or the cloud metadata endpoint (SSRF)
 - [MobilityData/gtfs-validator-api#17](https://github.com/MobilityData/gtfs-validator-api/pull/17): the Docker image let the JVM use only 25% of the container memory
 - [spring-projects/spring-kafka#4997](https://github.com/spring-projects/spring-kafka/pull/4997): share consumers (Kafka queues) ignored the consumer properties set on the container or the listener
+- [spring-projects/spring-kafka#5044](https://github.com/spring-projects/spring-kafka/pull/5044): exceptions marked as retryable on the error handler were not retried when a whole batch failed
 
 In review
 
