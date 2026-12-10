@@ -2,7 +2,9 @@
 
 Java and Spring Boot developer from Brazil. Most of my time goes into backend work and into fixing real bugs in open-source projects.
 
-[Portfolio](https://jooaogui.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/joao-guilherme-andrade-santos) · Maranhão, Brazil · open to remote work
+[Portfolio](https://jooaogui.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/joao-guilherme-andrade-santos) · Maranhão, Brazil
+
+**Open to work:** remote backend roles, full-time or contract. Java, Spring Boot (including upgrades to Spring Boot 4), REST APIs, Kafka and PostgreSQL, plus Brazilian e-invoicing (NF-e/NFC-e). The easiest way to reach me is on [LinkedIn](https://www.linkedin.com/in/joao-guilherme-andrade-santos).
 
 #### What I'm building
 
