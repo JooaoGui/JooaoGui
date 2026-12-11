@@ -28,6 +28,7 @@ Merged
 - [MobilityData/gtfs-validator-api#17](https://github.com/MobilityData/gtfs-validator-api/pull/17): the Docker image let the JVM use only 25% of the container memory
 - [spring-projects/spring-kafka#4997](https://github.com/spring-projects/spring-kafka/pull/4997): share consumers (Kafka queues) ignored the consumer properties set on the container or the listener
 - [spring-projects/spring-kafka#5044](https://github.com/spring-projects/spring-kafka/pull/5044): exceptions marked as retryable on the error handler were not retried when a whole batch failed
+- [spring-projects/spring-amqp#3929](https://github.com/spring-projects/spring-amqp/pull/3929): the AMQP 1.0 listener container stayed stopped when `start()` was called right after `stop()`
 
 In review
 
