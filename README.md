@@ -29,6 +29,7 @@ Merged
 - [spring-projects/spring-kafka#4997](https://github.com/spring-projects/spring-kafka/pull/4997): share consumers (Kafka queues) ignored the consumer properties set on the container or the listener
 - [spring-projects/spring-kafka#5044](https://github.com/spring-projects/spring-kafka/pull/5044): exceptions marked as retryable on the error handler were not retried when a whole batch failed
 - [spring-projects/spring-amqp#3929](https://github.com/spring-projects/spring-amqp/pull/3929): the AMQP 1.0 listener container stayed stopped when `start()` was called right after `stop()`
+- [spring-projects/spring-amqp#3931](https://github.com/spring-projects/spring-amqp/pull/3931): if one consumer failed to start, the AMQP 1.0 listener container stayed half started; now `start()` builds all consumers or none, so it can be retried
 
 In review
 
